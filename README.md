@@ -110,6 +110,5 @@
 </p>
 
 <p align="center">
-  <sub>First, solve the problem. Then, write the code.</sub><br>
-  <sub><code>// hand-built svg · no template inside</code></sub>
+  <sub>First, solve the problem. Then, write the code.</sub>
 </p>
