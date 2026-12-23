@@ -1,71 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 450" width="980" height="450" role="img" aria-label="Terminal card: whoami, focus tree, principles">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 528" width="980" height="528" role="img" aria-label="Terminal card: whoami, stack tree, principles — qeeya">
   <defs>
     <linearGradient id="termBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B0D1B"/>
-      <stop offset="0.6" stop-color="#0D1024"/>
-      <stop offset="1" stop-color="#0A0C18"/>
+      <stop offset="0" stop-color="#070E1B"/>
+      <stop offset="0.6" stop-color="#0A1526"/>
+      <stop offset="1" stop-color="#060C17"/>
     </linearGradient>
     <radialGradient id="termGlow" cx="0.1" cy="0.1" r="0.75">
-      <stop offset="0" stop-color="#5356CD" stop-opacity="0.22"/>
-      <stop offset="0.55" stop-color="#5356CD" stop-opacity="0.05"/>
-      <stop offset="1" stop-color="#5356CD" stop-opacity="0"/>
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.17"/>
+      <stop offset="0.55" stop-color="#38BDF8" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="titleBg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#131735"/>
-      <stop offset="1" stop-color="#0F1229"/>
+      <stop offset="0" stop-color="#0E2039"/>
+      <stop offset="1" stop-color="#0A1628"/>
+    </linearGradient>
+    <linearGradient id="pengBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#98AEF2"/>
+      <stop offset="0.55" stop-color="#6078BE"/>
+      <stop offset="1" stop-color="#465C97"/>
+    </linearGradient>
+    <linearGradient id="pengBelly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D6E8F8"/>
+    </linearGradient>
+    <linearGradient id="pengBeak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC46B"/>
+      <stop offset="1" stop-color="#FF8A3D"/>
     </linearGradient>
     <clipPath id="termClip">
-      <rect width="980" height="450" rx="16"/>
+      <rect width="980" height="528" rx="16"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#termClip)" font-family="'Cascadia Code','JetBrains Mono',Consolas,Menlo,Monaco,'Courier New',monospace" font-size="17.5">
     <!-- background -->
-    <rect width="980" height="450" fill="url(#termBg)"/>
-    <rect width="980" height="450" fill="url(#termGlow)"/>
+    <rect width="980" height="528" fill="url(#termBg)"/>
+    <rect width="980" height="528" fill="url(#termGlow)"/>
 
     <!-- title bar -->
     <rect width="980" height="46" fill="url(#titleBg)"/>
-    <line x1="0" y1="46" x2="980" y2="46" stroke="#1E2448" stroke-width="1.5"/>
+    <line x1="0" y1="46" x2="980" y2="46" stroke="#172B45" stroke-width="1.5"/>
     <circle cx="28" cy="23" r="6.5" fill="#FF5F57"/>
     <circle cx="50" cy="23" r="6.5" fill="#FEBC2E"/>
     <circle cx="72" cy="23" r="6.5" fill="#28C840"/>
-    <text x="490" y="28" text-anchor="middle" font-size="13.5" fill="#8C93B8">eae400@github — ~/profile</text>
-    <text x="944" y="28" text-anchor="end" font-size="12.5" fill="#4E557D">zsh</text>
+    <text x="490" y="28" text-anchor="middle" font-size="13.5" fill="#8FA6C4">qeeya@github — ~/profile</text>
+    <text x="944" y="28" text-anchor="end" font-size="12.5" fill="#4A6180">zsh</text>
 
-    <!-- ================= right column: pixel neofetch ================= -->
+    <!-- ================= right column: pixel penguin ================= -->
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/>
-      <g fill="#8B8EFF">
+
+      <!-- body -->
+      <g fill="url(#pengBody)">
         <!-- r1 -->
-        <rect x="751.9" y="143.9" width="15.2" height="15.2" rx="2.2"/><rect x="768.9" y="143.9" width="15.2" height="15.2" rx="2.2"/><rect x="785.9" y="143.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="143.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="143.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="143.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="143.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="143.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="785.9" y="175.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="175.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="175.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="175.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="175.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="175.9" width="15.2" height="15.2" rx="2.2"/>
         <!-- r2 -->
-        <rect x="751.9" y="160.9" width="15.2" height="15.2" rx="2.2"/><rect x="768.9" y="160.9" width="15.2" height="15.2" rx="2.2"/><rect x="785.9" y="160.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="160.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="160.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="160.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="160.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="160.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="768.9" y="192.9" width="15.2" height="15.2" rx="2.2"/><rect x="785.9" y="192.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="192.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="192.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="192.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="192.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="192.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="192.9" width="15.2" height="15.2" rx="2.2"/>
         <!-- r3 -->
-        <rect x="819.9" y="177.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="177.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="751.9" y="209.9" width="15.2" height="15.2" rx="2.2"/><rect x="768.9" y="209.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="209.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="209.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="209.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="209.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="209.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="209.9" width="15.2" height="15.2" rx="2.2"/>
         <!-- r4 -->
-        <rect x="819.9" y="194.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="194.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="768.9" y="226.9" width="15.2" height="15.2" rx="2.2"/><rect x="785.9" y="226.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="226.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="226.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="226.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="226.9" width="15.2" height="15.2" rx="2.2"/>
         <!-- r5 -->
-        <rect x="751.9" y="211.9" width="15.2" height="15.2" rx="2.2"/><rect x="768.9" y="211.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="211.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="211.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="211.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="211.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="751.9" y="243.9" width="15.2" height="15.2" rx="2.2"/><rect x="768.9" y="243.9" width="15.2" height="15.2" rx="2.2"/><rect x="785.9" y="243.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="243.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="243.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="243.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="243.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="243.9" width="15.2" height="15.2" rx="2.2"/>
         <!-- r6 -->
-        <rect x="751.9" y="228.9" width="15.2" height="15.2" rx="2.2"/><rect x="768.9" y="228.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="228.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="228.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="228.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="228.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="751.9" y="260.9" width="15.2" height="15.2" rx="2.2"/><rect x="768.9" y="260.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="260.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="260.9" width="15.2" height="15.2" rx="2.2"/>
         <!-- r7 -->
-        <rect x="751.9" y="245.9" width="15.2" height="15.2" rx="2.2"/><rect x="768.9" y="245.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="245.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="245.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="734.9" y="277.9" width="15.2" height="15.2" rx="2.2"/><rect x="751.9" y="277.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="277.9" width="15.2" height="15.2" rx="2.2"/><rect x="921.9" y="277.9" width="15.2" height="15.2" rx="2.2"/>
         <!-- r8 -->
-        <rect x="751.9" y="262.9" width="15.2" height="15.2" rx="2.2"/><rect x="768.9" y="262.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="262.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="262.9" width="15.2" height="15.2" rx="2.2"/>
-      </g>
-      <g fill="#4FE3EA">
+        <rect x="734.9" y="294.9" width="15.2" height="15.2" rx="2.2"/><rect x="751.9" y="294.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="294.9" width="15.2" height="15.2" rx="2.2"/><rect x="921.9" y="294.9" width="15.2" height="15.2" rx="2.2"/>
         <!-- r9 -->
-        <rect x="785.9" y="279.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="279.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="279.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="279.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="279.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="279.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="734.9" y="311.9" width="15.2" height="15.2" rx="2.2"/><rect x="751.9" y="311.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="311.9" width="15.2" height="15.2" rx="2.2"/><rect x="921.9" y="311.9" width="15.2" height="15.2" rx="2.2"/>
         <!-- r10 -->
-        <rect x="785.9" y="296.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="296.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="296.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="296.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="296.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="296.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="751.9" y="328.9" width="15.2" height="15.2" rx="2.2"/><rect x="768.9" y="328.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="328.9" width="15.2" height="15.2" rx="2.2"/><rect x="904.9" y="328.9" width="15.2" height="15.2" rx="2.2"/>
       </g>
+
+      <!-- belly -->
+      <g fill="url(#pengBelly)">
+        <!-- r6 -->
+        <rect x="785.9" y="260.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="260.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="260.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="260.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="260.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="260.9" width="15.2" height="15.2" rx="2.2"/>
+        <!-- r7 -->
+        <rect x="768.9" y="277.9" width="15.2" height="15.2" rx="2.2"/><rect x="785.9" y="277.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="277.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="277.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="277.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="277.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="277.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="277.9" width="15.2" height="15.2" rx="2.2"/>
+        <!-- r8 -->
+        <rect x="768.9" y="294.9" width="15.2" height="15.2" rx="2.2"/><rect x="785.9" y="294.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="294.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="294.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="294.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="294.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="294.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="294.9" width="15.2" height="15.2" rx="2.2"/>
+        <!-- r9 -->
+        <rect x="768.9" y="311.9" width="15.2" height="15.2" rx="2.2"/><rect x="785.9" y="311.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="311.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="311.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="311.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="311.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="311.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="311.9" width="15.2" height="15.2" rx="2.2"/>
+        <!-- r10 -->
+        <rect x="785.9" y="328.9" width="15.2" height="15.2" rx="2.2"/><rect x="802.9" y="328.9" width="15.2" height="15.2" rx="2.2"/><rect x="819.9" y="328.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="328.9" width="15.2" height="15.2" rx="2.2"/><rect x="853.9" y="328.9" width="15.2" height="15.2" rx="2.2"/><rect x="870.9" y="328.9" width="15.2" height="15.2" rx="2.2"/>
+      </g>
+
+      <!-- eyes -->
+      <g fill="#FFFFFF">
+        <rect x="785.9" y="209.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="870.9" y="209.9" width="15.2" height="15.2" rx="2.2"/>
+      </g>
+
+      <!-- beak -->
+      <g fill="url(#pengBeak)">
+        <rect x="819.9" y="226.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="226.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="819.9" y="243.9" width="15.2" height="15.2" rx="2.2"/><rect x="836.9" y="243.9" width="15.2" height="15.2" rx="2.2"/>
+      </g>
+
+      <!-- feet -->
+      <g fill="#FF9B4A">
+        <rect x="768.9" y="345.9" width="15.2" height="15.2" rx="2.2"/><rect x="785.9" y="345.9" width="15.2" height="15.2" rx="2.2"/>
+        <rect x="870.9" y="345.9" width="15.2" height="15.2" rx="2.2"/><rect x="887.9" y="345.9" width="15.2" height="15.2" rx="2.2"/>
+      </g>
+
       <!-- palette swatches -->
-      <rect x="734" y="348" width="24" height="7" rx="3.5" fill="#5356CD"/>
-      <rect x="776" y="348" width="24" height="7" rx="3.5" fill="#8B8EFF"/>
-      <rect x="818" y="348" width="24" height="7" rx="3.5" fill="#4FE3EA"/>
-      <rect x="860" y="348" width="24" height="7" rx="3.5" fill="#A78BFA"/>
-      <rect x="902" y="348" width="24" height="7" rx="3.5" fill="#3DDC97"/>
+      <rect x="734" y="398" width="24" height="7" rx="3.5" fill="#7E96DE"/>
+      <rect x="776" y="398" width="24" height="7" rx="3.5" fill="#38BDF8"/>
+      <rect x="818" y="398" width="24" height="7" rx="3.5" fill="#4FE3EA"/>
+      <rect x="860" y="398" width="24" height="7" rx="3.5" fill="#F2F9FF"/>
+      <rect x="902" y="398" width="24" height="7" rx="3.5" fill="#FF9B4A"/>
     </g>
 
     <!-- ================= left column: session ================= -->
@@ -73,64 +119,76 @@
     <!-- $ whoami -->
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.3s" fill="freeze"/>
-      <text x="32" y="92"><tspan fill="#4FE3EA" font-weight="700">$</tspan><tspan fill="#ECEFFA" font-weight="600"> whoami</tspan></text>
+      <text x="32" y="92"><tspan fill="#4FE3EA" font-weight="700">$</tspan><tspan fill="#F2F7FF" font-weight="600"> whoami</tspan></text>
     </g>
 
-    <!-- EAE400 — CS undergrad, builder by default -->
+    <!-- qeeya — Java backend × Vue frontend · full-stack -->
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.7s" fill="freeze"/>
-      <text x="32" y="122"><tspan fill="#8B8EFF" font-weight="700">EAE400</tspan><tspan fill="#C3CAE8"> — CS undergrad, builder by default</tspan></text>
+      <text x="32" y="122"><tspan fill="#7DD3FC" font-weight="700">qeeya</tspan><tspan fill="#C6D3E6"> — Java backend × Vue frontend · full-stack</tspan></text>
     </g>
 
-    <!-- $ tree ~/focus -->
+    <!-- $ tree ~/stack -->
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.15s" fill="freeze"/>
-      <text x="32" y="158"><tspan fill="#4FE3EA" font-weight="700">$</tspan><tspan fill="#ECEFFA" font-weight="600"> tree ~/focus</tspan></text>
+      <text x="32" y="158"><tspan fill="#4FE3EA" font-weight="700">$</tspan><tspan fill="#F2F7FF" font-weight="600"> tree ~/stack</tspan></text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.45s" fill="freeze"/>
-      <text x="32" y="184" fill="#5D6489">.</text>
+      <text x="32" y="184" fill="#4E6180">.</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.62s" fill="freeze"/>
-      <text x="32" y="210" xml:space="preserve"><tspan fill="#5D6489">├── </tspan><tspan fill="#8B8EFF" font-weight="600">systems/</tspan><tspan fill="#5D6489">      </tspan><tspan fill="#B4BBDB">x86-64 · memory · Linux · GDB · Ghidra</tspan></text>
+      <text x="32" y="208" xml:space="preserve"><tspan fill="#4E6180">├── </tspan><tspan fill="#7DD3FC" font-weight="600">frontend/</tspan><tspan fill="#4E6180">     </tspan><tspan fill="#C6D3E6">Vue · Vue Router · Pinia · Vuex · ES6</tspan></text>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.8s" fill="freeze"/>
-      <text x="32" y="234" xml:space="preserve"><tspan fill="#5D6489">├── </tspan><tspan fill="#8B8EFF" font-weight="600">agents/</tspan><tspan fill="#5D6489">       </tspan><tspan fill="#B4BBDB">LLM apps · RAG · tool calling · prompt design</tspan></text>
+      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.78s" fill="freeze"/>
+      <text x="32" y="232" xml:space="preserve"><tspan fill="#4E6180">├── </tspan><tspan fill="#7DD3FC" font-weight="600">ui/</tspan><tspan fill="#4E6180">           </tspan><tspan fill="#C6D3E6">Element UI · Naive UI · Vant UI · TDesign</tspan></text>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.98s" fill="freeze"/>
-      <text x="32" y="258" xml:space="preserve"><tspan fill="#5D6489">└── </tspan><tspan fill="#8B8EFF" font-weight="600">fullstack/</tspan><tspan fill="#5D6489">    </tspan><tspan fill="#B4BBDB">Next.js · Vue 3 · FastAPI · SQL Server</tspan></text>
+      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="1.94s" fill="freeze"/>
+      <text x="32" y="256" xml:space="preserve"><tspan fill="#4E6180">├── </tspan><tspan fill="#7DD3FC" font-weight="600">visual/</tspan><tspan fill="#4E6180">       </tspan><tspan fill="#C6D3E6">ECharts · DataV · responsive dashboards</tspan></text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="2.1s" fill="freeze"/>
+      <text x="32" y="280" xml:space="preserve"><tspan fill="#4E6180">├── </tspan><tspan fill="#7DD3FC" font-weight="600">backend/</tspan><tspan fill="#4E6180">      </tspan><tspan fill="#C6D3E6">Java · Spring Boot · MyBatis-Plus · Sa-Token</tspan></text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="2.26s" fill="freeze"/>
+      <text x="32" y="304" xml:space="preserve"><tspan fill="#4E6180">├── </tspan><tspan fill="#7DD3FC" font-weight="600">devops/</tspan><tspan fill="#4E6180">       </tspan><tspan fill="#C6D3E6">Redis · RabbitMQ · Nginx · Docker · Linux</tspan></text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="2.42s" fill="freeze"/>
+      <text x="32" y="328" xml:space="preserve"><tspan fill="#4E6180">└── </tspan><tspan fill="#7DD3FC" font-weight="600">tools/</tspan><tspan fill="#4E6180">        </tspan><tspan fill="#C6D3E6">Git · npm · Postman · Fiddler · Apifox</tspan></text>
     </g>
 
     <!-- $ cat principles.txt -->
     <g opacity="0">
-      <animate attributeName="opacity" values="0;1" dur="0.22s" begin="2.45s" fill="freeze"/>
-      <text x="32" y="294"><tspan fill="#4FE3EA" font-weight="700">$</tspan><tspan fill="#ECEFFA" font-weight="600"> cat principles.txt</tspan></text>
+      <animate attributeName="opacity" values="0;1" dur="0.22s" begin="2.85s" fill="freeze"/>
+      <text x="32" y="366"><tspan fill="#4FE3EA" font-weight="700">$</tspan><tspan fill="#F2F7FF" font-weight="600"> cat principles.txt</tspan></text>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="2.8s" fill="freeze"/>
-      <text x="32" y="320" xml:space="preserve"><tspan fill="#4FE3EA" font-weight="600">01</tspan><tspan fill="#C3CAE8">  Read the source — docs skip the interesting parts</tspan></text>
+      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="3.2s" fill="freeze"/>
+      <text x="32" y="394" xml:space="preserve"><tspan fill="#4FE3EA" font-weight="600">01</tspan><tspan fill="#C6D3E6">  Read the error. Read the docs. Read the source.</tspan></text>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="3.05s" fill="freeze"/>
-      <text x="32" y="346" xml:space="preserve"><tspan fill="#4FE3EA" font-weight="600">02</tspan><tspan fill="#C3CAE8">  Make it work, make it right, make it fast.</tspan></text>
+      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="3.45s" fill="freeze"/>
+      <text x="32" y="420" xml:space="preserve"><tspan fill="#4FE3EA" font-weight="600">02</tspan><tspan fill="#C6D3E6">  Make it work, make it right, make it fast.</tspan></text>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="3.3s" fill="freeze"/>
-      <text x="32" y="372" xml:space="preserve"><tspan fill="#4FE3EA" font-weight="600">03</tspan><tspan fill="#C3CAE8">  If you can't explain it, you don't understand it yet.</tspan></text>
+      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="3.7s" fill="freeze"/>
+      <text x="32" y="446" xml:space="preserve"><tspan fill="#4FE3EA" font-weight="600">03</tspan><tspan fill="#C6D3E6">  If you can't explain it, you don't understand it yet.</tspan></text>
     </g>
 
     <!-- trailing prompt + blinking cursor -->
     <g opacity="0">
-      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="3.75s" fill="freeze"/>
-      <text x="32" y="408"><tspan fill="#4FE3EA" font-weight="700">$</tspan></text>
+      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="4.15s" fill="freeze"/>
+      <text x="32" y="488"><tspan fill="#4FE3EA" font-weight="700">$</tspan></text>
     </g>
-    <rect x="57" y="391" width="10.5" height="20" rx="1.5" fill="#4FE3EA" opacity="0">
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.05s" begin="3.9s" repeatCount="indefinite"/>
+    <rect x="57" y="471" width="10.5" height="20" rx="1.5" fill="#FFA94D" opacity="0">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.05s" begin="4.3s" repeatCount="indefinite"/>
     </rect>
   </g>
 
-  <rect x="0.75" y="0.75" width="978.5" height="448.5" rx="16" fill="none" stroke="#262C57" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="978.5" height="526.5" rx="16" fill="none" stroke="#1C3350" stroke-width="1.5"/>
 </svg>

@@ -1,111 +1,116 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="EAE400 — Systems underneath. Agents on top." width="100%" />
-</div>
+<p align="center">
+  <img src="assets/banner.svg" alt="qeeya — Java underneath. Vue on top." width="100%">
+</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=EAE400&label=visitors&color=5356CD&style=flat-square" alt="visitors" />
-  <img src="https://img.shields.io/badge/focus-systems%20%C2%B7%20agents%20%C2%B7%20full%20stack-5356CD?style=flat-square&labelColor=0B0D1A" alt="focus" />
-  <img src="https://img.shields.io/badge/status-building%20in%20public-3DDC97?style=flat-square&labelColor=0B0D1A" alt="status" />
+  <img alt="Focus" src="https://img.shields.io/badge/Focus-Java%20Backend%20%C3%97%20Vue-38BDF8?style=for-the-badge">
+  <img alt="Role" src="https://img.shields.io/badge/Role-Full--Stack-FF8A3D?style=for-the-badge">
+  <img alt="Location" src="https://img.shields.io/badge/Guangzhou-China-0A1526?style=for-the-badge&labelColor=0A1526">
 </p>
 
----
-
-## 01 · About
-
-I'm **EAE400** — a Computer Science undergraduate who wants to understand computers at every layer: from the bytes sitting on the stack to the tokens an LLM streams back. I learn by building things, breaking them on purpose, and then rebuilding them properly.
-
-- **Systems & Security** — x86-64 assembly, memory corruption, GDB / Ghidra, Linux internals
-- **AI Agents** — LLM applications, RAG pipelines, tool calling, prompt design
-- **Full-stack** — Next.js · Vue 3 · FastAPI · SQL Server
-- **Right now** — preparing for the CS postgraduate exam (408) and writing more code in public
-
-<br/>
-
-<div align="center">
-  <img src="assets/terminal.svg" alt="EAE400 — terminal card" width="94%" />
-</div>
-
----
-
-## 02 · Stack
-
-<div align="center">
-
-<sub><samp>// languages</samp></sub>
-
-<p>
-  <img src="https://img.shields.io/badge/C-1A1E3D?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-1A1E3D?style=for-the-badge&logo=cplusplus&logoColor=659AD2" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-1A1E3D?style=for-the-badge&logo=openjdk&logoColor=F89820" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-1A1E3D?style=for-the-badge&logo=python&logoColor=5FA8DB" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-1A1E3D?style=for-the-badge&logo=typescript&logoColor=4D9FFF" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-1A1E3D?style=for-the-badge&logoColor=FFFFFF" alt="SQL Server" />
+<p align="center">
+  <img src="assets/divider.svg" alt="divider" width="100%">
 </p>
 
-<sub><samp>// systems &amp; tools</samp></sub>
+### 01 · About
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-1A1E3D?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-1A1E3D?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-1A1E3D?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GDB-1A1E3D?style=for-the-badge&logoColor=FFFFFF" alt="GDB" />
-  <img src="https://img.shields.io/badge/Ghidra-1A1E3D?style=for-the-badge&logoColor=FFFFFF" alt="Ghidra" />
+你好，我是 **qeeya** 👋 计算机科学与技术专业在读，主攻 **Java 后端 + Vue 前端** 的全栈方向。习惯把界面做干净、把接口做稳、把数据讲清楚。
+
+- **Java 后端** — Java 基础与设计模式，Spring / Spring Boot / MyBatis / MyBatis-Plus / RuoYi，Sa-Token 权限认证
+- **Vue 前端** — Vue 全家桶（Vue Router / Vuex / Pinia / Vue CLI），Element UI / Naive UI / Vant UI / TDesign
+- **数据可视化** — ECharts、DataV，响应式大屏与仪表盘，PC / 移动端兼容
+- **中间件与部署** — Redis、RabbitMQ、Nginx、Docker、Linux，日常用 Git 管理代码
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="qeeya — terminal" width="100%">
 </p>
 
-<sub><samp>// web &amp; backend</samp></sub>
+<br>
 
-<p>
-  <img src="https://img.shields.io/badge/React-1A1E3D?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-1A1E3D?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vue.js-1A1E3D?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-1A1E3D?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/FastAPI-1A1E3D?style=for-the-badge&logo=fastapi&logoColor=25C2A0" alt="FastAPI" />
+<p align="center">
+  <img src="assets/divider.svg" alt="divider" width="100%">
 </p>
 
-<sub><samp>// ai &amp; data</samp></sub>
+### 02 · Stack
 
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1A1E3D?style=for-the-badge&logo=langchain&logoColor=FFFFFF" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Ollama-1A1E3D?style=for-the-badge&logo=ollama&logoColor=FFFFFF" alt="Ollama" />
-  <img src="https://img.shields.io/badge/RAG%20Pipelines-1A1E3D?style=for-the-badge&logoColor=FFFFFF" alt="RAG Pipelines" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-1A1E3D?style=for-the-badge&logoColor=FFFFFF" alt="Prompt Engineering" />
-</p>
+**Frontend**
 
-</div>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Vue Router](https://img.shields.io/badge/Vue_Router-42B883?style=for-the-badge)
+![Vuex](https://img.shields.io/badge/Vuex-42B883?style=for-the-badge)
+![Pinia](https://img.shields.io/badge/Pinia-15243D?style=for-the-badge&logo=pinia&logoColor=FFD859)
+![Vue CLI](https://img.shields.io/badge/Vue_CLI-15243D?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
 
----
+**UI & Visualization**
+
+![Element UI](https://img.shields.io/badge/Element_UI-409EFF?style=for-the-badge)
+![Naive UI](https://img.shields.io/badge/Naive_UI-18A058?style=for-the-badge)
+![Vant UI](https://img.shields.io/badge/Vant_UI-1989FA?style=for-the-badge)
+![TDesign](https://img.shields.io/badge/TDesign-0052D9?style=for-the-badge)
+![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=for-the-badge&logo=apacheecharts&logoColor=white)
+![DataV](https://img.shields.io/badge/DataV-15243D?style=for-the-badge&logoColor=38BDF8)
+
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-F89820?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MyBatis](https://img.shields.io/badge/MyBatis-15243D?style=for-the-badge)
+![MyBatis Plus](https://img.shields.io/badge/MyBatis_Plus-15243D?style=for-the-badge)
+![RuoYi](https://img.shields.io/badge/RuoYi-15243D?style=for-the-badge)
+![Sa Token](https://img.shields.io/badge/Sa_Token-15243D?style=for-the-badge)
+
+**Middleware & Server**
+
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Fiddler](https://img.shields.io/badge/Fiddler-15243D?style=for-the-badge)
+![Apifox](https://img.shields.io/badge/Apifox-F44A1F?style=for-the-badge&logo=apifox&logoColor=white)
+![IDEA](https://img.shields.io/badge/IDEA-7C5CFF?style=for-the-badge&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Termius](https://img.shields.io/badge/Termius-5B6CFF?style=for-the-badge&logo=termius&logoColor=white)
+![Navicat](https://img.shields.io/badge/Navicat-15243D?style=for-the-badge)
 
 <!--
-================================================================
-  UNLOCK：以下两块先留空，不会在页面上显示。
-  等你的第一个公开仓库上线后，把注释符号删掉，瞬间生效。
-================================================================
+### 03 · GitHub Stats
 
-## 03 · GitHub Stats
+> 等公开仓库和提交记录攒起来以后，把这一整段外面的注释去掉即可。
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EAE400&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&bg_color=0B0D1A&title_color=8B8EFF&text_color=C3CAE8&icon_color=4FE3EA&border_color=262C57&border_radius=12" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EAE400&layout=compact&langs_count=8&bg_color=0B0D1A&title_color=8B8EFF&text_color=C3CAE8&border_color=262C57&border_radius=12" height="165" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=EAE400&background=0B0D1A&border=262C57&stroke=262C57&ring=8B8EFF&fire=4FE3EA&currStreakLabel=8B8EFF&currStreakNum=ECEFFA&sideNums=ECEFFA&sideLabels=9098BC&dates=6D74A0&border_radius=12" alt="Contribution streak" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=EAE400&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=FFA94D&text_color=C6D3E6&rank_icon=github" height="165" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EAE400&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C6D3E6&langs_count=8" height="165" alt="Top languages">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=EAE400&hide_border=true&background=0D1117&ring=38BDF8&fire=FFA94D&currStreakLabel=38BDF8&sideLabels=C6D3E6&dates=6E86A6" alt="GitHub streak">
+</p>
 
----
+### 04 · Selected Work
 
-## 04 · Selected Work
+> 上线第一个公开仓库后，把这段注释去掉，替掉示例链接和文字。
 
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| [project-name](https://github.com/EAE400/project-name) | One line that says what it does and why it matters. | C · Linux |
-| [project-name](https://github.com/EAE400/project-name) | One line that says what it does and why it matters. | Next.js · FastAPI |
-| [project-name](https://github.com/EAE400/project-name) | One line that says what it does and why it matters. | Python · LangChain |
-
+| 项目 | 一句话 | 技术栈 |
+| --- | --- | --- |
+| [project-name](https://github.com/EAE400?tab=repositories) | 它能做什么、解决了什么问题 | Vue · Spring Boot · Redis |
 -->
 
-<div align="center">
-  <img src="assets/divider.svg" width="72%" alt="" />
-  <br/>
-  <sub><samp>First make it work. Then make it right. Then make it fast.</samp></sub>
-  <br/>
-  <sub><samp>// hand-built svg · no template inside</samp></sub>
-</div>
+<p align="center">
+  <img src="assets/divider.svg" alt="divider" width="100%">
+</p>
+
+<p align="center">
+  <sub>First, solve the problem. Then, write the code.</sub><br>
+  <sub><code>// hand-built svg · no template inside</code></sub>
+</p>

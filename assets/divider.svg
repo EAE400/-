@@ -1,19 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 24" width="1280" height="24" role="img" aria-label="pixel divider">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-label="section divider">
   <defs>
-    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5356CD" stop-opacity="0"/>
-      <stop offset="1" stop-color="#5356CD" stop-opacity="0.9"/>
+    <linearGradient id="divL" x1="36" y1="0" x2="516" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.55"/>
     </linearGradient>
-    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5356CD" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#5356CD" stop-opacity="0"/>
+    <linearGradient id="divR" x1="684" y1="0" x2="1164" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
     </linearGradient>
+    <filter id="divBlur" x="-60%" y="-200%" width="220%" height="500%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
   </defs>
-  <rect x="150" y="11" width="452" height="2" fill="url(#fadeL)"/>
-  <rect x="678" y="11" width="452" height="2" fill="url(#fadeR)"/>
-  <rect x="604" y="10" width="4" height="4" fill="#5356CD" opacity="0.7"/>
-  <rect x="618" y="9" width="6" height="6" fill="#8B8EFF"/>
-  <rect x="656" y="9" width="6" height="6" fill="#A78BFA"/>
-  <rect x="672" y="10" width="4" height="4" fill="#5356CD" opacity="0.7"/>
-  <rect x="633" y="5" width="14" height="14" rx="2.5" fill="#4FE3EA" transform="rotate(45 640 12)"/>
+
+  <!-- snow glow behind center -->
+  <ellipse cx="600" cy="28" rx="62" ry="20" fill="#38BDF8" filter="url(#divBlur)" opacity="0.35">
+    <animate attributeName="opacity" values="0.22;0.5;0.22" dur="4s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- lines -->
+  <rect x="36" y="27.5" width="480" height="1.5" fill="url(#divL)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="684" y="27.5" width="480" height="1.5" fill="url(#divR)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" begin="0.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- side dots -->
+  <circle cx="552" cy="28.25" r="4.5" fill="#FFA94D"/>
+  <circle cx="648" cy="28.25" r="4.5" fill="#FFA94D"/>
+
+  <!-- pixel accents -->
+  <rect x="526" y="25.5" width="5" height="5" rx="1" fill="#4FE3EA" opacity="0.8">
+    <animate attributeName="opacity" values="0.35;0.9;0.35" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="669" y="25.5" width="5" height="5" rx="1" fill="#4FE3EA" opacity="0.8">
+    <animate attributeName="opacity" values="0.35;0.9;0.35" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- center rotating diamond -->
+  <g>
+    <polygon points="600,15 613,28 600,41 587,28" fill="#38BDF8" stroke="#F2F9FF" stroke-width="1.4" stroke-linejoin="round"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 600 28" to="360 600 28" dur="14s" repeatCount="indefinite"/>
+  </g>
 </svg>
