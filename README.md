@@ -5,7 +5,6 @@
 <p align="center">
   <img alt="Focus" src="https://img.shields.io/badge/Focus-Java%20Backend%20%C3%97%20Vue-38BDF8?style=for-the-badge">
   <img alt="Role" src="https://img.shields.io/badge/Role-Full--Stack-FF8A3D?style=for-the-badge">
-  <img alt="Location" src="https://img.shields.io/badge/Guangzhou-China-0A1526?style=for-the-badge&labelColor=0A1526">
 </p>
 
 <p align="center">
