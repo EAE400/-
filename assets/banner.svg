@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="EAE400 — Systems underneath. Agents on top.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090B16"/>
+      <stop offset="0.55" stop-color="#0D1024"/>
+      <stop offset="1" stop-color="#090B16"/>
+    </linearGradient>
+
+    <radialGradient id="glowA" cx="0.83" cy="0.38" r="0.55">
+      <stop offset="0" stop-color="#5356CD" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#5356CD" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#5356CD" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowB" cx="0.08" cy="0.95" r="0.55">
+      <stop offset="0" stop-color="#4FE3EA" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#4FE3EA" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D3D5FF"/>
+      <stop offset="0.45" stop-color="#8B8EFF"/>
+      <stop offset="1" stop-color="#4FE3EA"/>
+    </linearGradient>
+
+    <linearGradient id="pixGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9598FF"/>
+      <stop offset="0.55" stop-color="#6E71F2"/>
+      <stop offset="1" stop-color="#5A5DE0"/>
+    </linearGradient>
+
+    <linearGradient id="fadeMaskGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="0.6" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#8B8EFF" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+
+    <mask id="gridMask">
+      <rect width="1280" height="360" fill="url(#fadeMaskGrad)"/>
+    </mask>
+
+    <filter id="blurBig" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <filter id="blurMid" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <clipPath id="roundClip">
+      <rect width="1280" height="360" rx="22"/>
+    </clipPath>
+
+    <clipPath id="typeClip">
+      <rect x="68" y="214" width="0" height="44">
+        <animate attributeName="width"
+          values="0;14.85;29.7;44.55;59.4;74.25;89.1;103.95;118.8;133.65;148.5;163.35;178.2;193.05;207.9;222.75;237.6;252.45;267.3;282.15;297;311.85;326.7;341.55;356.4;371.25;386.1;400.95;415.8;430.65;445.5;460.35;475.2;490.05;504.9"
+          calcMode="discrete" dur="2.04s" begin="0.9s" fill="freeze"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="chipClip">
+      <rect x="66" y="46" width="238" height="33" rx="9"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+    <!-- backdrop -->
+    <rect width="1280" height="360" fill="url(#bg)"/>
+    <rect width="1280" height="360" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect width="1280" height="360" fill="url(#glowA)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1280" height="360" fill="url(#glowB)"/>
+
+    <!-- top sheen -->
+    <rect x="0" y="0" width="1280" height="1.5" fill="#ffffff" opacity="0.10"/>
+
+    <!-- floating pixels -->
+    <g>
+      <rect x="712" y="78" width="9" height="9" rx="1.5" fill="#4FE3EA" opacity="0.75">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="5.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.25;0.8;0.25" dur="5.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="806" y="296" width="6" height="6" rx="1" fill="#A78BFA" opacity="0.7">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 7;0 0" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.75;0.2" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="940" y="64" width="7" height="7" rx="1.2" fill="#8B8EFF" opacity="0.8">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="4.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.3;0.85;0.3" dur="4.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1178" y="310" width="8" height="8" rx="1.4" fill="#4FE3EA" opacity="0.55">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="5.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.15;0.6;0.15" dur="5.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="584" y="312" width="6" height="6" rx="1" fill="#7C7FFF" opacity="0.8">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.8;0.2" dur="6.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="868" y="148" width="5" height="5" rx="1" fill="#A78BFA" opacity="0.6">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 6;0 0" dur="4.3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.15;0.7;0.15" dur="4.3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="770" y="202" width="4" height="4" rx="0.8" fill="#4FE3EA" opacity="0.5">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5.9s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- mascot glow -->
+    <ellipse cx="1118" cy="180" rx="130" ry="118" fill="#5356CD" filter="url(#blurBig)" opacity="0.5">
+      <animate attributeName="opacity" values="0.35;0.6;0.35" dur="6.5s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- pixel mascot (12 x 12 grid, cell 15px) -->
+    <g fill="url(#pixGrad)">
+      <!-- row 1 -->
+      <rect x="1044.1" y="104.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1059.1" y="104.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1074.1" y="104.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1089.1" y="104.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1134.1" y="104.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1149.1" y="104.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1164.1" y="104.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1179.1" y="104.1" width="12.8" height="12.8" rx="2"/>
+      <!-- row 2 -->
+      <rect x="1044.1" y="119.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1059.1" y="119.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1074.1" y="119.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1089.1" y="119.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1134.1" y="119.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1149.1" y="119.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1164.1" y="119.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1179.1" y="119.1" width="12.8" height="12.8" rx="2"/>
+      <!-- row 3 -->
+      <rect x="1104.1" y="134.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1119.1" y="134.1" width="12.8" height="12.8" rx="2"/>
+      <!-- row 4 -->
+      <rect x="1104.1" y="149.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1119.1" y="149.1" width="12.8" height="12.8" rx="2"/>
+      <!-- row 5 -->
+      <rect x="1044.1" y="164.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1059.1" y="164.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1104.1" y="164.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1119.1" y="164.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1164.1" y="164.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1179.1" y="164.1" width="12.8" height="12.8" rx="2"/>
+      <!-- row 6 -->
+      <rect x="1044.1" y="179.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1059.1" y="179.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1104.1" y="179.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1119.1" y="179.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1164.1" y="179.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1179.1" y="179.1" width="12.8" height="12.8" rx="2"/>
+      <!-- row 7 -->
+      <rect x="1044.1" y="194.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1059.1" y="194.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1164.1" y="194.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1179.1" y="194.1" width="12.8" height="12.8" rx="2"/>
+      <!-- row 8 -->
+      <rect x="1044.1" y="209.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1059.1" y="209.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1164.1" y="209.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1179.1" y="209.1" width="12.8" height="12.8" rx="2"/>
+      <!-- row 9 -->
+      <rect x="1074.1" y="224.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1089.1" y="224.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1104.1" y="224.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1119.1" y="224.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1134.1" y="224.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1149.1" y="224.1" width="12.8" height="12.8" rx="2"/>
+      <!-- row 10 -->
+      <rect x="1074.1" y="239.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1089.1" y="239.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1104.1" y="239.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1119.1" y="239.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1134.1" y="239.1" width="12.8" height="12.8" rx="2"/>
+      <rect x="1149.1" y="239.1" width="12.8" height="12.8" rx="2"/>
+    </g>
+
+    <!-- twinkling accent pixels inside the mascot -->
+    <g>
+      <rect x="1134.1" y="104.1" width="12.8" height="12.8" rx="2" fill="#6E71F2">
+        <animate attributeName="fill" values="#6E71F2;#4FE3EA;#6E71F2" keyTimes="0;0.5;1" dur="4.4s" begin="0.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1119.1" y="164.1" width="12.8" height="12.8" rx="2" fill="#6E71F2">
+        <animate attributeName="fill" values="#6E71F2;#A78BFA;#6E71F2" keyTimes="0;0.5;1" dur="4.4s" begin="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1089.1" y="224.1" width="12.8" height="12.8" rx="2" fill="#6E71F2">
+        <animate attributeName="fill" values="#6E71F2;#4FE3EA;#6E71F2" keyTimes="0;0.5;1" dur="4.4s" begin="2.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1149.1" y="239.1" width="12.8" height="12.8" rx="2" fill="#6E71F2">
+        <animate attributeName="fill" values="#6E71F2;#A78BFA;#6E71F2" keyTimes="0;0.5;1" dur="4.4s" begin="3.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <text x="1118" y="298" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,Menlo,Monaco,'Courier New',monospace" font-size="14" fill="#6F77A3" letter-spacing="1.5">// pixel self-portrait</text>
+
+    <!-- ============ left: identity ============ -->
+
+    <!-- prompt chip -->
+    <g>
+      <rect x="66" y="46" width="238" height="33" rx="9" fill="#111530" stroke="#2C336B"/>
+      <circle cx="86" cy="62.5" r="4" fill="#3DDC97">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="100" y="67" font-family="'Cascadia Code','JetBrains Mono',Consolas,Menlo,Monaco,'Courier New',monospace" font-size="14" fill="#9AA2C8" xml:space="preserve">eae400@github<tspan fill="#4FE3EA">&#160;~&#160;$</tspan>&#160;whoami</text>
+    </g>
+
+    <!-- handle -->
+    <text x="64" y="188" font-family="'Cascadia Code','JetBrains Mono',Consolas,Menlo,Monaco,'Courier New',monospace" font-size="118" font-weight="700" fill="#5356CD" opacity="0.55" filter="url(#blurMid)" textLength="470" lengthAdjust="spacing">EAE400</text>
+    <text x="64" y="188" font-family="'Cascadia Code','JetBrains Mono',Consolas,Menlo,Monaco,'Courier New',monospace" font-size="118" font-weight="700" fill="url(#nameGrad)" textLength="470" lengthAdjust="spacing">EAE400</text>
+
+    <!-- typewriter tagline -->
+    <g clip-path="url(#typeClip)">
+      <text x="68" y="244" font-family="'Cascadia Code','JetBrains Mono',Consolas,Menlo,Monaco,'Courier New',monospace" font-size="27" fill="#B7BEDF" textLength="504.9" lengthAdjust="spacing" xml:space="preserve">Systems underneath. Agents on top.</text>
+    </g>
+    <rect x="576" y="222" width="12" height="27" rx="1.5" fill="#4FE3EA" opacity="0">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" begin="0.9s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- chinese subline -->
+    <text x="70" y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans SC',sans-serif" font-size="20" fill="#7E86AD" letter-spacing="1.5">底层系统 × 大模型智能体 × 全栈工程</text>
+
+    <!-- corner ticks -->
+    <path d="M 1256 44 v -18 h -18" fill="none" stroke="#4FE3EA" stroke-width="2" stroke-linecap="square" opacity="0.55"/>
+    <path d="M 24 316 v 18 h 18" fill="none" stroke="#5356CD" stroke-width="2" stroke-linecap="square" opacity="0.7"/>
+  </g>
+
+  <!-- frame -->
+  <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="22" fill="none" stroke="#2A3168" stroke-width="1.5"/>
+</svg>
